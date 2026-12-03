@@ -1,0 +1,68 @@
+$ python main.py --sample --today 2026-12-03
+Sample records loaded.
+
+========== TaskFlow ==========
+1. Add task
+2. Update task
+3. Mark task completed
+4. Delete task
+5. Search tasks
+6. Display all tasks
+7. Productivity analysis
+8. Generate charts
+0. Exit
+Choose an option: 7
+PRODUCTIVITY REPORT (as of 2026-12-03)
+
+Key metrics
+  Total tasks                 30
+  Completed                   21
+  Open                        9
+  Overdue                     2
+  Completion rate (%)         70.0
+  On-time completion (%)      85.7
+  Average days to complete    5.2
+  Estimated hours completed   54.0
+  Estimated hours still open  22.5
+
+Summary by category
+          tasks  completed  overdue  hours  completion_%
+category                                                
+Study         9          6        1   35.0          66.7
+Work          7          6        0   20.0          85.7
+Personal      4          2        0    6.0          50.0
+Health        4          4        0    9.5         100.0
+Finance       5          3        1    4.0          60.0
+Other         1          0        0    2.0           0.0
+
+Weekly trend (week starting Monday)
+            created  completed
+2026-10-05        4          2
+2026-10-12        3          4
+2026-10-19        2          1
+2026-10-26        3          2
+2026-11-02        2          4
+2026-11-09        3          2
+2026-11-16        3          3
+2026-11-23        5          2
+2026-11-30        5          1
+
+Insights
+  - 21 of 30 tasks are completed (70.0%).
+  - Highest completion rate: 100.0% in Health (4 of 4).
+  - Lowest completion rate: 0.0% in Other (0 of 1).
+  - 85.7% of completed tasks were finished by their due date.
+  - 2 open task(s) are overdue and should be handled first.
+  - 4 open task(s) are High priority.
+  - Last 28 days: 16 added, 9 completed, so the backlog is growing.
+
+[menu shown again]
+Choose an option: 8
+Saved charts/status.png
+Saved charts/category.png
+Saved charts/weekly_trend.png
+Saved charts/priority.png
+
+[menu shown again]
+Choose an option: 0
+Goodbye.

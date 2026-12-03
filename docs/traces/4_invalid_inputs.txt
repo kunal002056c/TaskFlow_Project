@@ -1,0 +1,69 @@
+$ python main.py --sample --today 2026-12-03
+Sample records loaded.
+
+========== TaskFlow ==========
+1. Add task
+2. Update task
+3. Mark task completed
+4. Delete task
+5. Search tasks
+6. Display all tasks
+7. Productivity analysis
+8. Generate charts
+0. Exit
+Choose an option: 9
+Error: please enter a number from 0 to 8.
+
+[menu shown again]
+Choose an option: 1
+Add a task (type :q at any prompt to cancel)
+Title: ab
+  Error: Title must be 3-60 characters long.
+Title: Boundary check task
+Category (Study/Work/Personal/Health/Finance/Other): Games
+  Error: Category must be one of: Study, Work, Personal, Health, Finance, Other.
+Category (Study/Work/Personal/Health/Finance/Other): Other
+Importance (1=Low, 2=Normal, 3=Critical): 5
+  Error: Importance must be 1 (Low), 2 (Normal) or 3 (Critical).
+Importance (1=Low, 2=Normal, 3=Critical): 1
+Due date (YYYY-MM-DD): 2026-02-30
+  Error: Due date is not a real calendar date.
+Due date (YYYY-MM-DD): 05/12/2026
+  Error: Due date must be written as YYYY-MM-DD.
+Due date (YYYY-MM-DD): 2026-12-02
+  Error: Due date of a new task cannot be in the past.
+Due date (YYYY-MM-DD): 2026-12-03
+Estimated hours: 0
+  Error: Estimated hours must be a number above 0 and at most 100.
+Estimated hours: 101
+  Error: Estimated hours must be a number above 0 and at most 100.
+Estimated hours: abc
+  Error: Estimated hours must be a number above 0 and at most 100.
+Estimated hours: 100
+Added task 31 with Medium priority.
+
+[menu shown again]
+Choose an option: 2
+Task ID to update: 999
+Error: No task with ID '999'.
+
+[menu shown again]
+Choose an option: 3
+Task ID to complete: 1
+Error: This task is already completed.
+
+[menu shown again]
+Choose an option: 1
+Add a task (type :q at any prompt to cancel)
+Title: :q
+Cancelled.
+
+[menu shown again]
+Choose an option: 4
+Task ID to delete: 20
+Delete 'Call bank about card charges'? (y/n): n
+Nothing deleted.
+
+[menu shown again]
+Choose an option: 0
+Goodbye.

@@ -1,0 +1,2 @@
+$ python main.py --data broken.json --today 2026-12-03
+Error: broken.json is not valid JSON (Expecting property name enclosed in double quotes: line 1 column 3 (char 2)).

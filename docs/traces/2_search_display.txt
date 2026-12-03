@@ -1,0 +1,70 @@
+$ python main.py --sample --today 2026-12-03
+Sample records loaded.
+
+========== TaskFlow ==========
+1. Add task
+2. Update task
+3. Mark task completed
+4. Delete task
+5. Search tasks
+6. Display all tasks
+7. Productivity analysis
+8. Generate charts
+0. Exit
+Choose an option: 5
+Leave a filter blank to ignore it.
+Keyword in title: 
+Category: Study
+Status: 
+Priority (High/Medium/Low): High
+ ID  Title                            Category  Priority Status      Due        Hours
+-------------------------------------------------------------------------------------
+ 25  Capstone project report          Study     High     In Progress 2026-12-05     8
+ 29  Prepare for viva questions       Study     High     Pending     2026-12-08     4
+  1  Python functions practice set    Study     High     Completed   2026-10-09     3
+  6  Statistics assignment 1          Study     High     Completed   2026-10-19     5
+  9  Revise OOP concepts              Study     High     Completed   2026-10-27     4
+ 12  Read two chapters on Pandas      Study     High     Completed   2026-11-04     3
+ 16  Matplotlib practice charts       Study     High     Completed   2026-11-16     3
+ 21  Mock test: data structures       Study     High     Completed   2026-11-27     3
+8 task(s).
+
+[menu shown again]
+Choose an option: 6
+ ID  Title                            Category  Priority Status      Due        Hours
+-------------------------------------------------------------------------------------
+ 20  Call bank about card charges     Finance   High     Pending     2026-11-24   0.5  OVERDUE
+ 28  Pay credit card bill             Finance   High     Pending     2026-12-04   0.5
+ 25  Capstone project report          Study     High     In Progress 2026-12-05     8
+ 29  Prepare for viva questions       Study     High     Pending     2026-12-08     4
+ 19  Organise study notes             Study     Medium   Pending     2026-11-30     2  OVERDUE
+ 27  Update resume                    Other     Medium   In Progress 2026-12-09     2
+ 30  Team retrospective notes         Work      Low      Pending     2026-12-07     1
+ 23  Sort and back up photos          Personal  Low      Pending     2026-12-15   2.5
+ 26  Plan weekend trip                Personal  Low      Pending     2026-12-20     2
+  2  Prepare sprint status update     Work      High     Completed   2026-10-08   1.5
+  1  Python functions practice set    Study     High     Completed   2026-10-09     3
+  4  Morning running plan: week 1     Health    High     Completed   2026-10-14     3
+  5  Pay electricity bill             Finance   High     Completed   2026-10-16   0.5
+  7  Fix login page bug               Work      High     Completed   2026-10-17     4
+  6  Statistics assignment 1          Study     High     Completed   2026-10-19     5
+  9  Revise OOP concepts              Study     High     Completed   2026-10-27     4
+ 10  Monthly budget review            Finance   High     Completed   2026-10-31   1.5
+ 12  Read two chapters on Pandas      Study     High     Completed   2026-11-04     3
+ 13  Buy birthday gift for Mom        Personal  High     Completed   2026-11-07     1
+ 14  Client demo slides               Work      High     Completed   2026-11-09     6
+ 16  Matplotlib practice charts       Study     High     Completed   2026-11-16     3
+ 17  Submit expense claim             Finance   High     Completed   2026-11-18     1
+ 18  Write unit tests for API         Work      High     Completed   2026-11-23     5
+ 21  Mock test: data structures       Study     High     Completed   2026-11-27     3
+ 22  Yoga routine: 5 sessions         Health    High     Completed   2026-11-29     4
+ 24  Code review for teammate         Work      High     Completed   2026-11-30   1.5
+  8  Book dental check-up             Health    Medium   Completed   2026-10-30   0.5
+ 15  Meal prep for the week           Health    Medium   Completed   2026-11-12     2
+  3  Renew library membership         Personal  Low      Completed   2026-10-20   0.5
+ 11  Clean up project folder          Work      Low      Completed   2026-11-06     1
+30 task(s).
+
+[menu shown again]
+Choose an option: 0
+Goodbye.

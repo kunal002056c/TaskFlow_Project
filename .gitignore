@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+charts/
+data/tasks.json
+data/*.bak

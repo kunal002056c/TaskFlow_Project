@@ -1,0 +1,36 @@
+test_charts_are_created (tests.test_tracker.AnalysisTests.test_charts_are_created) ... ok
+test_empty_data (tests.test_tracker.AnalysisTests.test_empty_data) ... ok
+test_metrics_match_raw_records (tests.test_tracker.AnalysisTests.test_metrics_match_raw_records) ... ok
+test_one_open_task (tests.test_tracker.AnalysisTests.test_one_open_task) ... ok
+test_totals_are_consistent (tests.test_tracker.AnalysisTests.test_totals_are_consistent) ... ok
+test_due_today_is_allowed_and_not_overdue (tests.test_tracker.BoundaryTests.test_due_today_is_allowed_and_not_overdue) ... ok
+test_hour_limits (tests.test_tracker.BoundaryTests.test_hour_limits) ... ok
+test_leap_day (tests.test_tracker.BoundaryTests.test_leap_day) ... ok
+test_priority_rule_edges (tests.test_tracker.BoundaryTests.test_priority_rule_edges) ... ok
+test_title_length_limits (tests.test_tracker.BoundaryTests.test_title_length_limits) ... ok
+test_damaged_files (tests.test_tracker.FileErrorTests.test_damaged_files) ... ok
+test_failed_save_keeps_old_data (tests.test_tracker.FileErrorTests.test_failed_save_keeps_old_data) ... ok
+test_missing_file_means_no_tasks (tests.test_tracker.FileErrorTests.test_missing_file_means_no_tasks) ... ok
+test_bad_category_and_importance (tests.test_tracker.InvalidInputTests.test_bad_category_and_importance) ... ok
+test_bad_dates (tests.test_tracker.InvalidInputTests.test_bad_dates) ... ok
+test_bad_hours (tests.test_tracker.InvalidInputTests.test_bad_hours) ... ok
+test_bad_titles (tests.test_tracker.InvalidInputTests.test_bad_titles) ... ok
+test_cannot_complete_twice (tests.test_tracker.InvalidInputTests.test_cannot_complete_twice) ... ok
+test_failed_update_changes_nothing (tests.test_tracker.InvalidInputTests.test_failed_update_changes_nothing) ... ok
+test_past_due_date_rejected_and_nothing_saved (tests.test_tracker.InvalidInputTests.test_past_due_date_rejected_and_nothing_saved) ... ok
+test_unknown_id (tests.test_tracker.InvalidInputTests.test_unknown_id) ... ok
+test_add_reprompts_until_valid (tests.test_tracker.MenuTests.test_add_reprompts_until_valid) ... ok
+test_bad_menu_choice_and_unknown_id (tests.test_tracker.MenuTests.test_bad_menu_choice_and_unknown_id) ... ok
+test_cancel_and_declined_delete (tests.test_tracker.MenuTests.test_cancel_and_declined_delete) ... ok
+test_end_of_input_exits_cleanly (tests.test_tracker.MenuTests.test_end_of_input_exits_cleanly) ... ok
+test_add_saves_to_file (tests.test_tracker.ValidInputTests.test_add_saves_to_file) ... ok
+test_complete_then_reopen (tests.test_tracker.ValidInputTests.test_complete_then_reopen) ... ok
+test_delete_does_not_reuse_id (tests.test_tracker.ValidInputTests.test_delete_does_not_reuse_id) ... ok
+test_input_is_cleaned (tests.test_tracker.ValidInputTests.test_input_is_cleaned) ... ok
+test_search_filters_combine (tests.test_tracker.ValidInputTests.test_search_filters_combine) ... ok
+test_update_and_persist (tests.test_tracker.ValidInputTests.test_update_and_persist) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.717s
+
+OK

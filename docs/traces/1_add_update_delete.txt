@@ -1,0 +1,52 @@
+$ python main.py --sample --today 2026-12-03
+Sample records loaded.
+
+========== TaskFlow ==========
+1. Add task
+2. Update task
+3. Mark task completed
+4. Delete task
+5. Search tasks
+6. Display all tasks
+7. Productivity analysis
+8. Generate charts
+0. Exit
+Choose an option: 1
+Add a task (type :q at any prompt to cancel)
+Title: Practice SQL joins
+Category (Study/Work/Personal/Health/Finance/Other): Study
+Importance (1=Low, 2=Normal, 3=Critical): 3
+Due date (YYYY-MM-DD): 2026-12-05
+Estimated hours: 2.5
+Added task 31 with High priority.
+
+[menu shown again]
+Choose an option: 2
+Task ID to update: 31
+ ID  Title                            Category  Priority Status      Due        Hours
+-------------------------------------------------------------------------------------
+ 31  Practice SQL joins               Study     High     Pending     2026-12-05   2.5
+1 task(s).
+Press Enter to keep a value, or type :q to cancel.
+New title: 
+New category (Study/Work/Personal/Health/Finance/Other): 
+New importance (1-3): 
+New due date (YYYY-MM-DD): 2026-12-12
+New estimated hours: 4
+New status (Pending/In Progress/Completed): In Progress
+Task 31 updated.
+
+[menu shown again]
+Choose an option: 3
+Task ID to complete: 28
+Task 28 marked as completed on 2026-12-03.
+
+[menu shown again]
+Choose an option: 4
+Task ID to delete: 30
+Delete 'Team retrospective notes'? (y/n): y
+Task 30 deleted.
+
+[menu shown again]
+Choose an option: 0
+Goodbye.

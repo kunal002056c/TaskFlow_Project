@@ -1,0 +1,26 @@
+$ python main.py --data empty.json --today 2026-12-03
+
+========== TaskFlow ==========
+1. Add task
+2. Update task
+3. Mark task completed
+4. Delete task
+5. Search tasks
+6. Display all tasks
+7. Productivity analysis
+8. Generate charts
+0. Exit
+Choose an option: 6
+No tasks found.
+
+[menu shown again]
+Choose an option: 7
+No tasks yet. Add some tasks to see insights.
+
+[menu shown again]
+Choose an option: 8
+No tasks to chart yet.
+
+[menu shown again]
+Choose an option: 0
+Goodbye.
